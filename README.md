@@ -31,10 +31,12 @@ A Spring Boot based Product Management System that provides CRUD operations with
 ## 📂 API Endpoints
 | Method | Endpoint | Description |
 |------|---------|-------------|
-| GET | /products | Get all products |
-| POST | /products | Add product |
-| PUT | /products/{id} | Update product |
-| DELETE | /products/{id} | Delete product |
+| GET | /products/{id} | Get product by id |
+| POST | /products/create | Add product |
+| PUT | /products/put | Update product |
+| DELETE | /products/{id} | Delete product by id |
+| GET | /products/all | Get all products |
+| GET | /products/page | Get product via pages |
 
 ## ⚙ Configuration
 Update `application.properties`:
