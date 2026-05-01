@@ -47,3 +47,4 @@ spring.datasource.password=YOUR_DB_PASSWORD
 
 spring.security.user.name=YOUR_USERNAME
 spring.security.user.password=YOUR_PASSWORD
+ok done
